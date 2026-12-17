@@ -2,9 +2,15 @@
   "source": "동행복권",
   "sourceUrl": "https://www.dhlottery.co.kr/pt720/result",
   "endpoint": "https://www.dhlottery.co.kr/pt720/selectPstPt720WnList.do",
-  "fetchedAt": "2026-12-17T09:45:24.506Z",
+  "fetchedAt": "2026-12-17T16:06:05.992Z",
   "scope": "연금복권720+ 회차별 1등 번호 (보너스 제외)",
   "draws": [
+    {
+      "round": 346,
+      "group": 2,
+      "number": "658144",
+      "date": "2026-12-17"
+    },
     {
       "round": 345,
       "group": 4,
