@@ -1,7 +1,8 @@
 {
-  "ok": true,
-  "lastAttemptAt": "2026-12-29T01:16:41.730Z",
+  "ok": false,
+  "lastAttemptAt": "2026-12-29T08:23:45.351Z",
   "lastSuccessAt": "2026-12-29T01:16:41.730Z",
   "latestRound": 347,
-  "latestDrawDate": "2026-12-24"
+  "latestDrawDate": "2026-12-24",
+  "error": "fetch failed"
 }
